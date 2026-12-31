@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faceenvoychaos.github.io/DIsCORD-Fix/sitemap.xml
